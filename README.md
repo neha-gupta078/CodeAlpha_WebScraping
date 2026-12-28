@@ -1,5 +1,3 @@
-# CodeAlpha_WebScraping
-
 # CodeAlpha Web Scraping Project
 
 ## About
